@@ -1,1 +1,2 @@
-
+https://raw.githubusercontent.com/menaceiiphotography-spec/RookCrawler/6469d25417f66372c2b0fd02d53c73159991a6ad/proxy_sources/master-deduped.txt
+https://raw.githubusercontent.com/nikita29a/FreeProxyList/refs/heads/main/mirror/1.txt
